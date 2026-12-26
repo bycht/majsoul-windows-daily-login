@@ -10,7 +10,7 @@
 [![Node](https://img.shields.io/badge/Node.js-%E2%89%A522-2563EB?logo=nodedotjs&logoColor=white)](package.json)
 [![Version](https://img.shields.io/badge/Version-0.1.0-7C3AED)](package.json)
 [![Type](https://img.shields.io/badge/Type-Local%20Windows%20tool-0D9488)](#-highlights)
-[![Stars](https://img.shields.io/github/stars/okht/majsoul-windows-daily-login?style=social)](https://github.com/okht/majsoul-windows-daily-login)
+[![Stars](https://img.shields.io/github/stars/bycht/majsoul-windows-daily-login?style=social)](https://github.com/bycht/majsoul-windows-daily-login)
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-F97316)](#-install)
 [![Browser](https://img.shields.io/badge/Browser-Microsoft%20Edge%20%2B%20CDP-16A34A)](#-workflow)
@@ -65,7 +65,7 @@ A **local-only** Windows runner for the CN web client (`https://game.maj-soul.co
 Run every command from the **repository root** (not an empty folder).
 
 ```powershell
-git clone https://github.com/okht/majsoul-windows-daily-login.git
+git clone https://github.com/bycht/majsoul-windows-daily-login.git
 cd majsoul-windows-daily-login
 
 npm ci
@@ -235,6 +235,6 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\uninstall.ps1
 
 <div align="center">
 
-Made by <a href="https://github.com/okht"><u>okht</u></a> © 2026
+Made by <a href="https://github.com/bycht"><u>bycht</u></a> © 2026
 
 </div>
